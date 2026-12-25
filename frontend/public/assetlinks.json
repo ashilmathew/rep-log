@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.netlify.mytrackere.twa",
+        "sha256_cert_fingerprints": ["29:E2:DE:F7:CB:3C:42:9F:16:2C:B7:BF:E0:92:E4:E1:21:94:B2:6D:11:E9:1A:C1:EA:BE:9C:23:5B:9C:70:B1"]
+      }
+    }]

@@ -1,0 +1,21 @@
+# The Rep Log server is reached through this site, so internet providers that block pythonanywhere.com
+# can't cut the app off. Netlify signs each forwarded request (x-nf-sign) with REPLOG_NF_SECRET,
+# which lets the server trust the visitor's address that Netlify passes along.
+[[redirects]]
+  from = "/api/*"
+  to = "https://YOUR-USERNAME.pythonanywhere.com/api/:splat"
+  status = 200
+  force = true
+  signed = "REPLOG_NF_SECRET"
+
+[[redirects]]
+  from = "/models/*"
+  to = "https://YOUR-USERNAME.pythonanywhere.com/models/:splat"
+  status = 200
+  force = true
+  signed = "REPLOG_NF_SECRET"
+
+[[redirects]]
+  from = "/.well-known/assetlinks.json"
+  to = "/assetlinks.json"
+  status = 200

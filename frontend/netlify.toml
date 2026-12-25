@@ -1,0 +1,7 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Your PythonAnywhere address, https://YOUR-USERNAME.pythonanywhere.com
+  VITE_API_URL = "https://YOUR-USERNAME.pythonanywhere.com"

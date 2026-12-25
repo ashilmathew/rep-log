@@ -1,0 +1,18 @@
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://YOUR-USERNAME.pythonanywhere.com; worker-src 'self' blob:; manifest-src 'self'; media-src 'self' data: blob:; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: no-referrer
+  Permissions-Policy: camera=(self), microphone=(self), geolocation=(), payment=(), usb=(), interest-cohort=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Cross-Origin-Opener-Policy: same-origin
+/assetlinks.json
+  Content-Type: application/json
+  Access-Control-Allow-Origin: *
+/replog.apk
+  Content-Type: application/vnd.android.package-archive
+  Content-Disposition: attachment; filename="Rep Log.apk"
+  Cache-Control: no-cache
+/replog-sensor.ino
+  Content-Type: text/plain; charset=utf-8
+  Content-Disposition: attachment; filename="replog-sensor.ino"
