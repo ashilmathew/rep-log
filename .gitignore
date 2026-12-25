@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-formcoach/
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.sqlite3
+backups/
+models/
+*.apk
+*.keystore
